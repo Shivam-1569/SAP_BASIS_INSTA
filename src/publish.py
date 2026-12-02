@@ -13,7 +13,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 CFG = yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8"))
-API = f"https://graph.instagram.com/{os.getenv('IG_API_VERSION', 'v25.0')}"
+API = f"https://graph.facebook.com/{os.getenv('IG_API_VERSION', 'v25.0')}"
 
 
 def call(method, path, **kw):
