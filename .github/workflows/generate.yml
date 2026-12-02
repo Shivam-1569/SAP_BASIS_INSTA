@@ -1,0 +1,34 @@
+name: Draft weekly content
+
+on:
+  schedule:
+    - cron: "0 15 * * 0"   # Sundays
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: instagram-post
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Generate drafts
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -m src.generate
+      - name: Commit drafts
+        run: |
+          git config user.name "ig-bot"
+          git config user.email "ig-bot@users.noreply.github.com"
+          git add content
+          git commit -m "drafts: weekly" || echo "nothing to commit"
+          git pull --rebase
+          git push
