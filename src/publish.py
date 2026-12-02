@@ -77,6 +77,7 @@ def main():
 
     post["published"] = {"media_id": media_id, "permalink": permalink,
                          "at": datetime.datetime.utcnow().isoformat() + "Z"}
+    (ROOT / "content" / "posted").mkdir(parents=True, exist_ok=True)
     (ROOT / "content" / "posted" / qfile.name).write_text(
         json.dumps(post, indent=2, ensure_ascii=False), encoding="utf-8")
     qfile.unlink()
