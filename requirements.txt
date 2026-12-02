@@ -1,0 +1,4 @@
+Pillow>=10.1
+requests
+pyyaml
+google-genai

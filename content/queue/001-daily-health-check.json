@@ -1,0 +1,14 @@
+{
+  "type": "carousel",
+  "title": "Your 5-minute daily SAP Basis health check",
+  "subtitle": "Five checks before you touch anything else",
+  "slides": [
+    {"heading": "Work processes", "body": "Look for processes running a long time or stuck in PRIV mode. One stuck process can slow the whole system.", "code": "SM50"},
+    {"heading": "System log", "body": "Scan for errors since yesterday: database issues, memory problems, update failures.", "code": "SM21"},
+    {"heading": "ABAP dumps", "body": "Sort by frequency. One dump repeating 500 times matters more than 20 one-offs.", "code": "ST22"},
+    {"heading": "Background jobs", "body": "Filter on Canceled. Check the critical ones first: billing runs and interfaces.", "code": "SM37"},
+    {"heading": "Update requests", "body": "Any failed or stopped updates? These can mean lost postings. Act on them fast.", "code": "SM13"}
+  ],
+  "caption": "Most outages show warning signs in the morning checks.\n\nThese five t-codes take about 5 minutes and catch most early problems.\n\nWhich one do you check first?",
+  "hashtags": ["#sapbasis", "#sapadmin", "#sap", "#sapcommunity", "#saptips"]
+}

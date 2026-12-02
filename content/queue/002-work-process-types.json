@@ -1,0 +1,14 @@
+{
+  "type": "single",
+  "title": "SAP work process types at a glance",
+  "points": [
+    "DIA - Dialog: handles online user requests",
+    "BTC - Background: runs scheduled batch jobs",
+    "UPD - Update: writes V1 database changes",
+    "UP2 - Update 2: writes V2, less urgent changes",
+    "ENQ - Enqueue: manages SAP locks",
+    "SPO - Spool: handles print requests"
+  ],
+  "caption": "Know which process type is stuck and you already know where to look.\n\nSave this for your next incident.\n\nWhich type causes you the most trouble?",
+  "hashtags": ["#sapbasis", "#sapadmin", "#sap", "#sapcommunity", "#saptips"]
+}

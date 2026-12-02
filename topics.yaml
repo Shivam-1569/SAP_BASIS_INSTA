@@ -1,0 +1,30 @@
+topics:
+  - Daily SAP Basis health check routine
+  - How to read an ST22 short dump quickly
+  - SM37 background job troubleshooting
+  - SAP work process types and what each does
+  - Transport management basics with STMS
+  - Reading transport return codes (0, 4, 8, 12)
+  - Stuck locks in SM12 and when to delete them
+  - Failed update requests in SM13
+  - SM59 RFC connection troubleshooting
+  - Profile parameters - RZ10 vs RZ11
+  - Operation modes and switching work processes day/night
+  - Memory and buffer monitoring with ST02 and ST06
+  - Applying support packages with SPAM/SAINT
+  - SAP kernel upgrade checklist
+  - System copy vs system refresh
+  - Client copy basics (SCC4, SCCL)
+  - Spool problems and SP01/SPAD checks
+  - SM21 system log - what to look for
+  - Number range issues and SNRO
+  - SSL certificates and STRUST
+  - SAP HANA backup basics every Basis admin should know
+  - SICF services - what to activate and what to leave off
+  - SAProuter basics
+  - Common SAP Basis interview questions
+  - SAP Basis career path - where Basis skills lead next
+  - What a Basis admin does in an S/4HANA conversion
+  - SAP BTP basics for Basis folks
+  - Mistakes junior Basis admins make
+  - Handover notes - what to document for the next shift

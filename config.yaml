@@ -1,0 +1,11 @@
+handle: "@_.shivam1569"          # shown in the footer of every slide
+brand: "SAP Basis Daily"        # small label at top of every slide
+size: [1080, 1350]              # 4:5 portrait, best use of feed space
+cta: "Save this for later and follow for more SAP Basis tips."
+hashtags_default: ["#sapbasis", "#sap", "#sapadmin", "#sapcommunity", "#sapcareers"]
+colors:
+  bg: "#0B1220"
+  card: "#131C2E"
+  accent: "#2EA8FF"
+  text: "#FFFFFF"
+  muted: "#9FB0C8"
